@@ -46,7 +46,9 @@ const projectData = {
       { src: "assets/project-metersbonwe.jpg", alt: "美特斯邦威 爆款与直播数据" },
       { src: "assets/project-metersbonwe-2.jpg", alt: "美特斯邦威 内容截图" },
       { src: "assets/project-metersbonwe-3.jpg", alt: "美特斯邦威 账号矩阵" },
-      { src: "assets/project-metersbonwe-4.jpg", alt: "美特斯邦威 门店内容" }
+      { src: "assets/project-metersbonwe-4.jpg", alt: "美特斯邦威 门店内容" },
+      { src: "assets/project-metersbonwe-5.jpg", alt: "门店带教脚本" },
+      { src: "assets/project-metersbonwe-6.jpg", alt: "美特斯邦威 内容截图" }
     ]
   },
   ai: {
